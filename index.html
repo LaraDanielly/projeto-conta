@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+            <a href="#entrada" id="entrada">Entrada</a>
+            <a href="#saida" id="saida">Saída</a>
+            <p><strong>Saldo:<div id="saldo">R$ 0,00</div></strong> </p>
+    </header>
+    <main>
+        <div class="container">
+            <!--Card ENTRADA-->
+            <div class="card cardleft cardentrada">
+                <h2>Entrada</h2>
+                <p>Saldo disponível: <div id="saldoEntrada">R$ 0,00</div></p>
+                <hr>
+                <input type="text" id="inputEntrada">
+                <button id="btnEntrada">Confirmar</button>
+            </div>
+            <!--Card SAÍDA-->
+            <div class="card cardleft cardsaida">
+                <h2>Saída</h2>
+                <p>Saldo disponível: <div id="saldoSaida">R$ 0,00</div></p>
+                <hr>
+                <input type="text" id="inputSaida">
+                <button id="btnSaida">Confirmar</button>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
